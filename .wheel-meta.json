@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1143,
+  "structure": "umbrella",
+  "slug": "bigthingbible-107",
+  "project": "big-things-australia-local-options-compared-0c1e49c2baaf87ee290",
+  "parent_t1_ref": "bigthingbible-153",
+  "node_role": "feeder",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "big things australia local options compared",
+  "intended_url": "https://sitesau.github.io/bigthingbible-107/",
+  "tier": "T2",
+  "writeback_nonce": "ae56b5fb4bb45454",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/big-things-australia-red-flags-137237d028486dbd9d3b38750eb95150/",
+      "anchor": "Big Things Australia Red Flags: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
